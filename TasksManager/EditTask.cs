@@ -16,14 +16,14 @@ namespace TasksManager
             mainForm = form;
             noteToEdit = note;
 
-            comboBox2.Items.AddRange(new string[] { "Новое", "В процессе", "Завершено" });
-            comboBox1.Items.AddRange(new string[] { "1", "2", "3", "4", "5" });
+            comboBoxStatus.Items.AddRange(new string[] { "Новое", "В процессе", "Завершено" });
+            comboBoxPriorit.Items.AddRange(new string[] { "1", "2", "3", "4", "5" });
 
-            textBox1.Text = noteToEdit.Title;
-            textBox2.Text = noteToEdit.Description;
-            dateTimePicker1.Value = DateTime.Parse(noteToEdit.DueDate);
-            comboBox2.SelectedItem = noteToEdit.Status;
-            comboBox1.SelectedItem = noteToEdit.Priority.ToString();
+            textBoxName.Text = noteToEdit.Title;
+            textBoxOpis.Text = noteToEdit.Description;
+            dateTimePickerTask.Value = DateTime.Parse(noteToEdit.DueDate);
+            comboBoxStatus.SelectedItem = noteToEdit.Status;
+            comboBoxPriorit.SelectedItem = noteToEdit.Priority.ToString();
 
             SaveTask.Click += SaveTask_Click;
             cancel.Click += Cancel_Click;
@@ -31,11 +31,11 @@ namespace TasksManager
 
         private void SaveTask_Click(object sender, EventArgs e)
         {
-            noteToEdit.Title = textBox1.Text;
-            noteToEdit.Description = textBox2.Text;
-            noteToEdit.DueDate = dateTimePicker1.Value.ToString("yyyy-MM-dd HH:mm");
-            noteToEdit.Status = comboBox2.SelectedItem.ToString();
-            noteToEdit.Priority = int.Parse(comboBox1.SelectedItem.ToString());
+            noteToEdit.Title = textBoxName.Text;
+            noteToEdit.Description = textBoxOpis.Text;
+            noteToEdit.DueDate = dateTimePickerTask.Value.ToString("yyyy-MM-dd HH:mm");
+            noteToEdit.Status = comboBoxStatus.SelectedItem.ToString();
+            noteToEdit.Priority = int.Parse(comboBoxPriorit.SelectedItem.ToString());
 
             db.UpdateNote(noteToEdit);
             mainForm.RefreshTable();

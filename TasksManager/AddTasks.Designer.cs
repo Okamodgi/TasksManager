@@ -18,17 +18,17 @@
         private void InitializeComponent()
         {
             this.NameTask = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
+            this.OpisanieTask = new System.Windows.Forms.Label();
+            this.DataTask = new System.Windows.Forms.Label();
+            this.TaskStatus = new System.Windows.Forms.Label();
+            this.TaskPrioritet = new System.Windows.Forms.Label();
             this.SaveTask = new System.Windows.Forms.Button();
             this.cancel = new System.Windows.Forms.Button();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
+            this.textBoxName = new System.Windows.Forms.TextBox();
+            this.textBoxOpis = new System.Windows.Forms.TextBox();
+            this.comboBoxPriorit = new System.Windows.Forms.ComboBox();
+            this.comboBoxStatus = new System.Windows.Forms.ComboBox();
+            this.dateTimePickerTasks = new System.Windows.Forms.DateTimePicker();
             this.SuspendLayout();
             // 
             // NameTask
@@ -40,41 +40,41 @@
             this.NameTask.TabIndex = 0;
             this.NameTask.Text = "Имя заметки:";
             // 
-            // label2
+            // OpisanieTask
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(31, 105);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(133, 16);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Описание заметки:";
+            this.OpisanieTask.AutoSize = true;
+            this.OpisanieTask.Location = new System.Drawing.Point(31, 105);
+            this.OpisanieTask.Name = "OpisanieTask";
+            this.OpisanieTask.Size = new System.Drawing.Size(133, 16);
+            this.OpisanieTask.TabIndex = 1;
+            this.OpisanieTask.Text = "Описание заметки:";
             // 
-            // label3
+            // DataTask
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(31, 164);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(125, 16);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Дата выполнения:";
+            this.DataTask.AutoSize = true;
+            this.DataTask.Location = new System.Drawing.Point(31, 164);
+            this.DataTask.Name = "DataTask";
+            this.DataTask.Size = new System.Drawing.Size(125, 16);
+            this.DataTask.TabIndex = 2;
+            this.DataTask.Text = "Дата выполнения:";
             // 
-            // label4
+            // TaskStatus
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(31, 238);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(56, 16);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "Статус:";
+            this.TaskStatus.AutoSize = true;
+            this.TaskStatus.Location = new System.Drawing.Point(31, 238);
+            this.TaskStatus.Name = "TaskStatus";
+            this.TaskStatus.Size = new System.Drawing.Size(56, 16);
+            this.TaskStatus.TabIndex = 3;
+            this.TaskStatus.Text = "Статус:";
             // 
-            // label5
+            // TaskPrioritet
             // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(31, 292);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(82, 16);
-            this.label5.TabIndex = 4;
-            this.label5.Text = "Приоритет:";
+            this.TaskPrioritet.AutoSize = true;
+            this.TaskPrioritet.Location = new System.Drawing.Point(31, 292);
+            this.TaskPrioritet.Name = "TaskPrioritet";
+            this.TaskPrioritet.Size = new System.Drawing.Size(82, 16);
+            this.TaskPrioritet.TabIndex = 4;
+            this.TaskPrioritet.Text = "Приоритет:";
             // 
             // SaveTask
             // 
@@ -94,79 +94,80 @@
             this.cancel.Text = "Отмена";
             this.cancel.UseVisualStyleBackColor = true;
             // 
-            // textBox1
+            // textBoxName
             // 
-            this.textBox1.Location = new System.Drawing.Point(238, 46);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(175, 22);
-            this.textBox1.TabIndex = 7;
+            this.textBoxName.Location = new System.Drawing.Point(238, 46);
+            this.textBoxName.Name = "textBoxName";
+            this.textBoxName.Size = new System.Drawing.Size(175, 22);
+            this.textBoxName.TabIndex = 7;
             // 
-            // textBox2
+            // textBoxOpis
             // 
-            this.textBox2.Location = new System.Drawing.Point(238, 90);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(175, 22);
-            this.textBox2.TabIndex = 8;
+            this.textBoxOpis.Location = new System.Drawing.Point(238, 90);
+            this.textBoxOpis.Name = "textBoxOpis";
+            this.textBoxOpis.Size = new System.Drawing.Size(175, 22);
+            this.textBoxOpis.TabIndex = 8;
             // 
-            // comboBox1
+            // comboBoxPriorit
             // 
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(238, 292);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(175, 24);
-            this.comboBox1.TabIndex = 9;
+            this.comboBoxPriorit.FormattingEnabled = true;
+            this.comboBoxPriorit.Location = new System.Drawing.Point(238, 292);
+            this.comboBoxPriorit.Name = "comboBoxPriorit";
+            this.comboBoxPriorit.Size = new System.Drawing.Size(175, 24);
+            this.comboBoxPriorit.TabIndex = 9;
             // 
-            // comboBox2
+            // comboBoxStatus
             // 
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(238, 238);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(175, 24);
-            this.comboBox2.TabIndex = 10;
+            this.comboBoxStatus.FormattingEnabled = true;
+            this.comboBoxStatus.Location = new System.Drawing.Point(238, 238);
+            this.comboBoxStatus.Name = "comboBoxStatus";
+            this.comboBoxStatus.Size = new System.Drawing.Size(175, 24);
+            this.comboBoxStatus.TabIndex = 10;
             // 
-            // dateTimePicker1
+            // dateTimePickerTasks
             // 
-            this.dateTimePicker1.Location = new System.Drawing.Point(238, 164);
-            this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(175, 22);
-            this.dateTimePicker1.TabIndex = 11;
+            this.dateTimePickerTasks.Location = new System.Drawing.Point(238, 164);
+            this.dateTimePickerTasks.Name = "dateTimePickerTasks";
+            this.dateTimePickerTasks.Size = new System.Drawing.Size(175, 22);
+            this.dateTimePickerTasks.TabIndex = 11;
             // 
             // AddTasks
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(440, 427);
-            this.Controls.Add(this.dateTimePicker1);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.dateTimePickerTasks);
+            this.Controls.Add(this.comboBoxStatus);
+            this.Controls.Add(this.comboBoxPriorit);
+            this.Controls.Add(this.textBoxOpis);
+            this.Controls.Add(this.textBoxName);
             this.Controls.Add(this.cancel);
             this.Controls.Add(this.SaveTask);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
+            this.Controls.Add(this.TaskPrioritet);
+            this.Controls.Add(this.TaskStatus);
+            this.Controls.Add(this.DataTask);
+            this.Controls.Add(this.OpisanieTask);
             this.Controls.Add(this.NameTask);
             this.Name = "AddTasks";
             this.Text = "AddTasks";
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         #endregion
 
         private System.Windows.Forms.Label NameTask;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label OpisanieTask;
+        private System.Windows.Forms.Label DataTask;
+        private System.Windows.Forms.Label TaskStatus;
+        private System.Windows.Forms.Label TaskPrioritet;
         private System.Windows.Forms.Button SaveTask;
         private System.Windows.Forms.Button cancel;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.DateTimePicker dateTimePicker1;
+        private System.Windows.Forms.TextBox textBoxName;
+        private System.Windows.Forms.TextBox textBoxOpis;
+        private System.Windows.Forms.ComboBox comboBoxPriorit;
+        private System.Windows.Forms.ComboBox comboBoxStatus;
+        private System.Windows.Forms.DateTimePicker dateTimePickerTasks;
     }
 }

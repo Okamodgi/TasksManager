@@ -14,14 +14,14 @@ namespace TasksManager
             db = database;
             mainForm = form;
 
-            comboBox2.Items.AddRange(new string[] { "Новое", "В процессе", "Завершено" });
-            comboBox2.SelectedIndex = 0;
+            comboBoxStatus.Items.AddRange(new string[] { "Новое", "В процессе", "Завершено" });
+            comboBoxStatus.SelectedIndex = 0;
 
-            comboBox1.Items.AddRange(new string[] { "1", "2", "3", "4", "5" });
-            comboBox1.SelectedIndex = 0;
+            comboBoxPriorit.Items.AddRange(new string[] { "1", "2", "3", "4", "5" });
+            comboBoxPriorit.SelectedIndex = 0;
 
-            dateTimePicker1.Format = DateTimePickerFormat.Custom;
-            dateTimePicker1.CustomFormat = "yyyy-MM-dd HH:mm";
+            dateTimePickerTasks.Format = DateTimePickerFormat.Custom;
+            dateTimePickerTasks.CustomFormat = "yyyy-MM-dd HH:mm";
 
             SaveTask.Click += SaveTask_Click;
             cancel.Click += Cancel_Click;
@@ -31,12 +31,12 @@ namespace TasksManager
         {
             Note note = new Note
             {
-                Title = textBox1.Text,
-                Description = textBox2.Text,
+                Title = textBoxName.Text,
+                Description = textBoxOpis.Text,
                 CreatedAt = DateTime.Now.ToString("yyyy-MM-dd HH:mm"),
-                DueDate = dateTimePicker1.Value.ToString("yyyy-MM-dd HH:mm"),
-                Status = comboBox2.SelectedItem.ToString(),
-                Priority = int.Parse(comboBox1.SelectedItem.ToString())
+                DueDate = dateTimePickerTasks.Value.ToString("yyyy-MM-dd HH:mm"),
+                Status = comboBoxStatus.SelectedItem.ToString(),
+                Priority = int.Parse(comboBoxPriorit.SelectedItem.ToString())
             };
 
             db.AddNote(note);
